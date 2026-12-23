@@ -1,0 +1,6 @@
+{
+  "name": "CredVault Backend",
+  "description": "CredVault – Certificate Issuing & Verification Platform REST API built with Node.js, Express.js, and MongoDB (Mongoose).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
